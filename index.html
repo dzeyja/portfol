@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Менің Портфолиом</title>
+  <link rel="stylesheet" href="./style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Alihan</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Басты бет</a></li>
+        <li><a href="about.html">Мен туралы</a></li>
+        <li><a href="#skills">Дағдылар</a></li>
+        <li><a href="#contact">Байланыс</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Сәлем, мен – Алихан 👋</h1>
+      <p>Мен веб-дамытуға қызығатын студентпін. HTML, CSS және JavaScript арқылы шағын жобалар жасаймын.</p>
+      <a href="#contact" class="btn">Хабарласу</a>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>Дағдыларым</h2>
+      <table>
+        <tr>
+          <th>Технология</th>
+          <th>Деңгей</th>
+        </tr>
+        <tr>
+          <td>HTML</td>
+          <td>Жақсы</td>
+        </tr>
+        <tr>
+          <td>CSS</td>
+          <td>Орташа</td>
+        </tr>
+        <tr>
+          <td>JavaScript</td>
+          <td>Бастапқы</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Байланыс</h2>
+      <form>
+        <label for="name">Атыңыз:</label>
+        <input type="text" id="name" name="name" required placeholder="Атыңызды жазыңыз">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required placeholder="email@exemple.com">
+
+        <label for="message">Хабарлама:</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Жіберу</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Alihan. Барлық құқықтар қорғалған.</p>
+  </footer>
+</body>
+</html>
