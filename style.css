@@ -8,8 +8,15 @@ body {
 }
 
 /* Навигация */
+
+main {
+    padding-top: 100px;
+}
 header {
-  border-bottom: 1px solid #eee;
+    position: fixed;
+    width: 100%;
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
 }
 
 .navbar {
